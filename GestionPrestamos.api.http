@@ -1,0 +1,6 @@
+@GestionPrestamos.api_HostAddress = http://localhost:5033
+
+GET {{GestionPrestamos.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
